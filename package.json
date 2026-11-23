@@ -1,15 +1,15 @@
 {
-  "name": "Flow",
+  "name": "opentube",
   "private": true,
   "version": "0.1.0-beta4",
-  "description": "Privacy-first YouTube and YouTube Music desktop companion to Flow for Android, powered by the native local FlowNeuro recommendation engine.",
-  "author": "A-EDev",
+  "description": "Privacy-first YouTube and YouTube Music desktop companion to OpenTube for Android, powered by the native local FlowNeuro recommendation engine.",
+  "author": "Masthan",
   "license": "GPL-3.0-only",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Flow-Tube/Flow-Desktop.git"
+    "url": "https://github.com/Masthan008/OpenTube.git"
   },
-  "homepage": "https://github.com/Flow-Tube/Flow-Desktop",
+  "homepage": "https://github.com/Masthan008/OpenTube",
   "type": "module",
   "packageManager": "pnpm@11.9.0",
   "engines": {

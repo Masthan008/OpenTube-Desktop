@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Flow",
+  "productName": "OpenTube",
   "version": "0.1.0-beta4",
-  "identifier": "io.github.aedev.flow.desktop",
+  "identifier": "io.github.masthan008.opentube.desktop",
   "build": {
     "beforeDevCommand": "pnpm dev",
     "devUrl": "http://localhost:1420",
@@ -14,7 +14,7 @@
     "windows": [
       {
         "label": "main",
-        "title": "Flow",
+        "title": "OpenTube",
         "width": 1280,
         "height": 800,
         "minWidth": 480,
@@ -32,7 +32,7 @@
   "plugins": {
     "deep-link": {
       "desktop": {
-        "schemes": ["flow"]
+        "schemes": ["opentube", "flow"]
       }
     },
     "updater": {
@@ -50,9 +50,9 @@
     "createUpdaterArtifacts": true,
     "targets": "all",
     "category": "Entertainment",
-    "shortDescription": "The privacy-first desktop companion to Flow for Android.",
-    "longDescription": "Flow Desktop is a privacy-first YouTube and YouTube Music companion to Flow for Android, with native playback and the fully local FlowNeuro recommendation engine.",
-    "copyright": "Copyright © 2025-2026 A-EDev",
+    "shortDescription": "The privacy-first desktop companion to OpenTube for Android.",
+    "longDescription": "OpenTube Desktop is a privacy-first YouTube and YouTube Music companion to OpenTube for Android, with native playback and the fully local FlowNeuro recommendation engine.",
+    "copyright": "Copyright © 2026 Masthan",
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",

@@ -10,9 +10,9 @@ export interface AppMetadata {
 }
 
 const FALLBACK_METADATA: AppMetadata = {
-  name: "Flow",
+  name: "OpenTube",
   version: "0.1.0",
-  identifier: "io.github.aedev.flow.desktop",
+  identifier: "io.github.masthan008.opentube.desktop",
   tauriVersion: "unknown",
   bundleType: "browser",
   source: "fallback",

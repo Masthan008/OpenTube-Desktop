@@ -10,7 +10,7 @@ interface LogoProps {
 
 export const Logo: React.FC<LogoProps> = ({ className = "", size = 48, showText = false }) => {
   return (
-    <div className={`flex items-center gap-1 select-none ${className}`}>
+    <div className={`flex items-center gap-1.5 select-none ${className}`}>
       <svg
         width={size}
         height={size}
@@ -24,7 +24,7 @@ export const Logo: React.FC<LogoProps> = ({ className = "", size = 48, showText 
           d={LOGO_SHAPE_PATH}
           className="fill-[var(--color-primary)]"
         />
-        {/* The "F" Symbol (Slanted for Speed) */}
+        {/* The OpenTube Play Arrow */}
         <path
           d={LOGO_GLYPH_PATH}
           className="fill-[var(--color-on-primary)]"
@@ -32,7 +32,7 @@ export const Logo: React.FC<LogoProps> = ({ className = "", size = 48, showText 
       </svg>
       {showText && (
         <span className="font-extrabold text-xl tracking-tight text-chrome-neutral-100">
-          Flow
+          OpenTube
         </span>
       )}
     </div>

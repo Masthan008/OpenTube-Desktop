@@ -1,18 +1,14 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://assets.flow-tube.org/v1/banners/flow-desktop-dark.svg">
-    <img alt="Flow Desktop. Privacy-first YouTube and YouTube Music for Windows, macOS and Linux." src="https://assets.flow-tube.org/v1/banners/flow-desktop-light.svg" width="100%">
-  </picture>
+  <h1>OpenTube Desktop</h1>
 
   **A privacy-respecting YouTube and YouTube Music client with a native, fully local recommendation engine.**
 
-  Flow Desktop is the desktop companion to [Flow for Android](https://github.com/Flow-Tube/Flow), built with Rust, Tauri, React, and TypeScript.
+  OpenTube Desktop is the desktop companion to [OpenTube for Android](https://github.com/Masthan008/OpenTube), built with Rust, Tauri, React, and TypeScript.
 
   <p>
-  <a href="https://github.com/Flow-Tube/Flow-Desktop/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://assets.flow-tube.org/v1/badges/pill/get-windows-dark.svg"><img alt="Download for Windows" src="https://assets.flow-tube.org/v1/badges/pill/get-windows-light.svg" height="60"></picture></a>
-  <a href="https://github.com/Flow-Tube/Flow-Desktop/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://assets.flow-tube.org/v1/badges/pill/get-macos-dark.svg"><img alt="Download for macOS" src="https://assets.flow-tube.org/v1/badges/pill/get-macos-light.svg" height="60"></picture></a>
-  <a href="https://github.com/Flow-Tube/Flow-Desktop/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://assets.flow-tube.org/v1/badges/pill/get-linux-dark.svg"><img alt="Download for Linux" src="https://assets.flow-tube.org/v1/badges/pill/get-linux-light.svg" height="60"></picture></a>
-  <a href="https://flatpark.org/apps/io.github.aedev.flow.desktop/"><img alt="Get it on FlatPark" src="https://flatpark.org/badges/get-it-on-flatpark.svg" height="60"></a>
+  <a href="https://github.com/Masthan008/OpenTube/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="https://assets.flow-tube.org/v1/badges/pill/get-windows-dark.svg"><img alt="Download for Windows" src="https://assets.flow-tube.org/v1/badges/pill/get-windows-light.svg" height="60"></picture></a>
+  <a href="https://github.com/Masthan008/OpenTube/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="https://assets.flow-tube.org/v1/badges/pill/get-macos-dark.svg"><img alt="Download for macOS" src="https://assets.flow-tube.org/v1/badges/pill/get-macos-light.svg" height="60"></picture></a>
+  <a href="https://github.com/Masthan008/OpenTube/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="https://assets.flow-tube.org/v1/badges/pill/get-linux-dark.svg"><img alt="Download for Linux" src="https://assets.flow-tube.org/v1/badges/pill/get-linux-light.svg" height="60"></picture></a>
   </p>
   <p>
   <a href="#downloads-and-supported-systems"><picture><source media="(prefers-color-scheme: dark)" srcset="https://assets.flow-tube.org/v1/badges/split/desktop-dark.svg"><img alt="Desktop: Windows · macOS · Linux" src="https://assets.flow-tube.org/v1/badges/split/desktop-light.svg" height="32"></picture></a>
@@ -20,10 +16,10 @@
   <a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://assets.flow-tube.org/v1/badges/split/license-dark.svg"><img alt="License: GPL-3.0" src="https://assets.flow-tube.org/v1/badges/split/license-light.svg" height="32"></picture></a>
   </p>
 
-  [**Downloads**](https://github.com/Flow-Tube/Flow-Desktop/releases) · [**Android app**](https://github.com/Flow-Tube/Flow) · [**Community**](https://www.reddit.com/r/Flow_Official/) · [**Support development**](#support--donations)
+  [**Downloads**](https://github.com/Masthan008/OpenTube/releases) · [**Android app**](https://github.com/Masthan008/OpenTube)
 </div>
 
-> Flow Desktop is under active development. Features and storage formats may change before the first stable release.
+> OpenTube Desktop is under active development. Features and storage formats may change before the first stable release.
 
 ---
 
@@ -39,7 +35,7 @@
 
 ### FlowNeuro
 
-FlowNeuro is Flow's native local recommendation engine. It learns from watches, skips, likes, dislikes, searches, topic preferences, and creator affinity, and ranks content on your device without sending a recommendation profile to a Flow server.
+FlowNeuro is OpenTube's native local recommendation engine. It learns from watches, skips, likes, dislikes, searches, topic preferences, and creator affinity, and ranks content on your device without sending a recommendation profile to an external server.
 
 The Control Center lets you inspect topic weights, time-based patterns, channel memory, learning activity, and blocked content. You can export, import, reset, or temporarily pause learning with Deep Flow mode.
 
@@ -47,7 +43,7 @@ The Control Center lets you inspect topic weights, time-based patterns, channel 
 
 ## Privacy and security
 
-- No Google account is required, and Flow contains no advertising or analytics SDK.
+- No Google account is required, and OpenTube contains no advertising or analytics SDK.
 - History, settings, library data, and recommendation state are stored locally in SQLite.
 - Tauri permissions are restricted to the main window and the OS, dialog, and external-link capabilities the app uses.
 - A strict Content Security Policy blocks arbitrary scripts, frames, objects, and remote application code.
@@ -55,41 +51,40 @@ The Control Center lets you inspect topic weights, time-based patterns, channel 
 - Media is relayed through a tokenized loopback-only proxy instead of exposing a public local server.
 - BotGuard and PO-token handling run through a native hidden WebView, with a packaged Node script retained only as a compatibility fallback.
 
-Flow still contacts YouTube and optional services such as SponsorBlock, DeArrow, Return YouTube Dislike, and configured lyrics providers when their features are used.
+OpenTube still contacts YouTube and optional services such as SponsorBlock, DeArrow, Return YouTube Dislike, and configured lyrics providers when their features are used.
 
 ---
 
 ## Downloads and supported systems
 
-Release builds are published through [GitHub Releases](https://github.com/Flow-Tube/Flow-Desktop/releases).
+Release builds are published through [GitHub Releases](https://github.com/Masthan008/OpenTube/releases).
 
 - **Stable:** reviewed releases intended for normal use.
-- **Beta / RC:** public GitHub prereleases for wider testing. These install as **Flow Beta** with isolated application data.
-- **Nightly:** automatic snapshots from `main`. These install as **Flow Nightly**, use isolated data, and may be unstable. Download the latest packages from the [Nightly release](https://github.com/Flow-Tube/Flow-Desktop/releases/tag/nightly), which every new build replaces.
+- **Beta / RC:** public GitHub prereleases for wider testing.
+- **Nightly:** automatic snapshots from `main`.
 
 | Platform | Supported versions | Architectures | Packages |
 | --- | --- | --- | --- |
 | Windows | Windows 10 22H2, Windows 11 | x64, ARM64 | NSIS installer |
 | macOS | macOS 13 Ventura or later | Intel x64, Apple Silicon | DMG |
-| Linux | Ubuntu 22.04+, Debian 12+, and comparable modern distributions | x64, ARM64 | AppImage, `.deb`, `.rpm`, Flatpak ([FlatPark](https://flatpark.org/apps/io.github.aedev.flow.desktop/)) |
+| Linux | Ubuntu 22.04+, Debian 12+, and comparable modern distributions | x64, ARM64 | AppImage, `.deb`, `.rpm` |
 
-Linux builds require a compatible glibc, GTK 3, and WebKitGTK 4.1 environment. Legacy 32-bit systems are not supported. See [docs/LINUX.md](docs/LINUX.md) for which package to pick, graphics problems, codecs, sync and moving from Beta to Stable.
+Linux builds require a compatible glibc, GTK 3, and WebKitGTK 4.1 environment. Legacy 32-bit systems are not supported.
 
-### Opening Flow on macOS
+### Opening OpenTube on macOS
 
-Flow isn't signed with an Apple Developer ID or notarized yet, so the first launch is blocked with a message such as "Apple could not verify Flow is free of malware" or "Flow is damaged and can't be opened". To open it:
+OpenTube isn't signed with an Apple Developer ID or notarized yet, so the first launch is blocked with a message such as "Apple could not verify OpenTube is free of malware" or "OpenTube is damaged and can't be opened". To open it:
 
-1. Open the DMG and drag Flow into your Applications folder. Flow can only update itself from there.
+1. Open the DMG and drag OpenTube into your Applications folder. OpenTube can only update itself from there.
 2. In Terminal, remove the download mark macOS puts on the app:
 
    ```sh
-   xattr -dr com.apple.quarantine /Applications/Flow.app
+   xattr -dr com.apple.quarantine /Applications/OpenTube.app
    ```
 
-   For a Beta or Nightly build, use `"/Applications/Flow Beta.app"` or `"/Applications/Flow Nightly.app"`, with the quotes.
-3. Open Flow as usual.
+3. Open OpenTube as usual.
 
-Without Terminal: try to open Flow once, then go to **System Settings > Privacy & Security**, scroll down to the message about Flow and click **Open Anyway**. Updates Flow installs itself don't need this again.
+Without Terminal: try to open OpenTube once, then go to **System Settings > Privacy & Security**, scroll down to the message about OpenTube and click **Open Anyway**. Updates OpenTube installs itself don't need this again.
 
 ### Flatpak (FlatPark)
 
@@ -195,11 +190,12 @@ Wallet URI support varies between wallet applications. Bitcoin, Ethereum, Solana
 
 ## License
 
-Flow Desktop is free software licensed under the [GNU General Public License v3.0](LICENSE).
+OpenTube Desktop is free software licensed under the [GNU General Public License v3.0](LICENSE).
 
-This license requires that any project using Flow's source code, including the FlowNeuro engine, must also be released as open source under GPLv3. It may not be used in a proprietary or closed-source application.
+This license requires that any project using OpenTube's source code, including the FlowNeuro engine, must also be released as open source under GPLv3. It may not be used in a proprietary or closed-source application.
 
-Copyright © 2025–2026 A-EDev
+Copyright © 2026 Masthan
+Based on Flow Desktop (Copyright © 2025–2026 A-EDev)
 
 ---
 

@@ -175,10 +175,10 @@ export function AboutTab() {
       </SettingsGroup>
 
       <SettingsGroup title={getString('settings_group_contact')}>
-        <LinkRow icon={<Globe size={16} />} label={getString('settings_website')} value="flow-tube.org" href="https://flow-tube.org" />
-        <LinkRow icon={<GithubIcon />} label={getString('settings_github')} value="Flow-Tube/Flow-Desktop" href="https://github.com/Flow-Tube/Flow-Desktop" />
+        <LinkRow icon={<Globe size={16} />} label={getString('settings_website')} value="github.com/Masthan008/OpenTube" href="https://github.com/Masthan008/OpenTube" />
+        <LinkRow icon={<GithubIcon />} label={getString('settings_github')} value="Masthan008/OpenTube" href="https://github.com/Masthan008/OpenTube" />
         <LinkRow icon={<RedditIcon />} label={getString('settings_reddit')} value="r/Flow_Official" href="https://reddit.com/r/Flow_Official" />
-        <LinkRow icon={<User size={16} />} label={getString('settings_creator')} value="A-EDev" href="https://github.com/A-EDev" />
+        <LinkRow icon={<User size={16} />} label={getString('settings_creator')} value="Masthan" href="https://github.com/Masthan008" />
       </SettingsGroup>
 
       <SettingsGroup title={getString('settings_group_support')}>
