@@ -533,9 +533,9 @@ jobs:
           set -euo pipefail
           printf '%s\n' "$NOTES" > release-notes.md
           if [[ "$PRERELEASE" == "true" ]]; then
-            title="Flow Beta v${VERSION}"
+            title="OpenTube Desktop Beta v${VERSION}"
           else
-            title="Flow v${VERSION}"
+            title="OpenTube Desktop v${VERSION}"
           fi
 
           # Installed apps read latest.json from releases/latest, which GitHub
