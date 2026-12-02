@@ -1,15 +1,15 @@
 {
   "name": "opentube",
   "private": true,
-  "version": "0.1.0-beta4",
+  "version": "0.1.0-beta5",
   "description": "Privacy-first YouTube and YouTube Music desktop companion to OpenTube for Android, powered by the native local FlowNeuro recommendation engine.",
   "author": "Masthan",
   "license": "GPL-3.0-only",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Masthan008/OpenTube.git"
+    "url": "https://github.com/Masthan008/OpenTube-Desktop.git"
   },
-  "homepage": "https://github.com/Masthan008/OpenTube",
+  "homepage": "https://open-tube-website.vercel.app/",
   "type": "module",
   "packageManager": "pnpm@11.9.0",
   "engines": {

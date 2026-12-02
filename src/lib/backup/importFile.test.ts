@@ -133,7 +133,7 @@ describe("importFile", () => {
   it("explains a file it can't read", async () => {
     readBackupFile.mockResolvedValue({ type: "unreadable", reason: "no_backup" });
 
-    await expect(importFile("other.zip", IMPORT_EVERYTHING, () => {})).rejects.toThrow("This archive doesn't hold a Flow backup.");
+    await expect(importFile("other.zip", IMPORT_EVERYTHING, () => {})).rejects.toThrow("This archive doesn't hold a OpenTube backup.");
   });
 
   it("stops without importing when an old master backup is declined", async () => {

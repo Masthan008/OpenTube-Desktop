@@ -107,7 +107,7 @@ describe("useLinkedDevicesStore", () => {
     api.retryKeychain.mockRejectedValueOnce({ kind: "linkedKeychain", message: "Waiting for access to the keychain" });
     await useLinkedDevicesStore.getState().retryKeychain();
     expect(useLinkedDevicesStore.getState().error).toBe(
-      "Flow could not get this device's keys from the system keychain. Unlock it or allow access, then try again.",
+      "OpenTube could not get this device's keys from the system keychain. Unlock it or allow access, then try again.",
     );
 
     api.retryKeychain.mockResolvedValueOnce(undefined);

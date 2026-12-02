@@ -9,7 +9,7 @@ import { pathToFileURL } from "node:url";
 import { parseChangelog } from "./changelog-format.mjs";
 
 export const SUPPORT_MESSAGE =
-  "Enjoying Flow? Consider supporting its development on [Open Collective](https://opencollective.com/flow-tube) or [Patreon](https://patreon.com/A_EDev) to help keep the app free, open source, ad-free, and improving!";
+  "OpenTube Desktop is 100% free and open-source software (GPL-3.0) with no ads, no accounts, and no telemetry. Releases are published at [OpenTube Desktop](https://github.com/Masthan008/OpenTube-Desktop) & [open-tube-website.vercel.app](https://open-tube-website.vercel.app/).";
 
 // Sentence-casing a heading would otherwise print "Macos" or "Youtube".
 const PROPER_NOUNS = { macos: "macOS", linux: "Linux", android: "Android", youtube: "YouTube" };
@@ -36,7 +36,7 @@ function renderMarkdownBlocks(blocks) {
 }
 
 export function renderGithubNotes({ meta, blocks }, tag) {
-  const out = [`# Flow ${tag}`];
+  const out = [`# OpenTube Desktop ${tag}`];
   const details = [];
   if (meta.DATE) details.push(`**Release date:** ${meta.DATE}`);
   if (meta.STATUS) details.push(`**Status:** ${sentenceCase(meta.STATUS)}`);

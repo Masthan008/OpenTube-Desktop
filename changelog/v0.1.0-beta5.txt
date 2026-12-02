@@ -1,10 +1,10 @@
-FLOW DESKTOP CHANGE LOG
+OPENTUBE DESKTOP CHANGE LOG
 VERSION: 0.1.0-beta5
-DATE: 2026-11-17
+DATE: 2026-12-02
 STATUS: PRE-RELEASE
 
 ABOUT
-Flow Desktop is a privacy-first YouTube and YouTube Music client - no account, no ads, no analytics, no telemetry. It is the desktop companion to Flow for Android.
+OpenTube Desktop is a privacy-first YouTube and YouTube Music client - no account, no ads, no analytics, no telemetry. It is the desktop companion to OpenTube for Android.
 
 LINUX
 - Fixed Flow staying on a slower graphics mode after 0.1.0-beta3 moved a working computer onto one (#660). The first launch tries the fast mode once and asks whether to keep it.

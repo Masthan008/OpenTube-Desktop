@@ -1,7 +1,7 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "OpenTube",
-  "version": "0.1.0-beta4",
+  "version": "0.1.0-beta5",
   "identifier": "io.github.masthan008.opentube.desktop",
   "build": {
     "beforeDevCommand": "pnpm dev",
@@ -37,9 +37,9 @@
     },
     "updater": {
       "endpoints": [
-        "https://github.com/Flow-Tube/Flow-Desktop/releases/latest/download/latest.json"
+        "https://github.com/Masthan008/OpenTube-Desktop/releases/latest/download/latest.json"
       ],
-      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEQ3NjQyOEVCREQxMjY5MjkKUldRcGFSTGQ2eWhrMThHMzB3Y29Tc3JsTFhpOGJqR1lGY0M0Z01DaVlzL01zNXhLTWUzUDdxcFIK",
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDUyMkFFOTQ2MTU3MUEwMzgKUldRNG9IRVZSdWtxVXZVN3MwMG5nVloyN2RxZ1RXNVJtc1AzUXBlY2wxUTlyUlRKZHNEZktZOEwK",
       "windows": {
         "installMode": "passive"
       }

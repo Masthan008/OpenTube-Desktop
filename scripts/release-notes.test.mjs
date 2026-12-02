@@ -34,7 +34,7 @@ describe("releaseNotes", () => {
     const dir = changelogDir({ "v0.2.0.txt": CHANGELOG });
     expect(releaseNotes("v0.2.0", { changelogDir: dir })).toBe(
       [
-        "# Flow v0.2.0",
+        "# OpenTube Desktop v0.2.0",
         "",
         "**Release date:** 2026-11-01",
         "**Status:** Pre-release",

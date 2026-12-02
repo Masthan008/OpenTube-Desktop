@@ -96,7 +96,6 @@ import { HistorySettleController } from "./components/sync/HistorySettleControll
 import { WellbeingController } from "./components/settings/WellbeingController";
 import { DownloadDialog } from "./components/downloads/DownloadDialog";
 import { DownloadActivity } from "./components/downloads/DownloadActivity";
-import { DonationPromptHost } from "./components/donations/DonationPrompt";
 import { UpdateManager } from "./components/updater/UpdateManager";
 import { ConfirmHost } from "./components/common/ConfirmHost";
 import { NoteEditorHost } from "./components/note/NoteEditorHost";
@@ -399,7 +398,6 @@ function App() {
         <DownloadDialog />
         <DownloadActivity />
       </LayoutGroup>
-      <DonationPromptHost enabled={IS_MAIN_WINDOW && location.pathname !== "/onboarding"} />
       <UpdateManager enabled={IS_MAIN_WINDOW && location.pathname !== "/onboarding"} />
       {IS_MAIN_WINDOW && <WhosWatchingOverlay />}
       {IS_MAIN_WINDOW && location.pathname !== "/onboarding" && <CrashReportHost />}

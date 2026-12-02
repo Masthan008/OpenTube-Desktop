@@ -391,7 +391,7 @@ jobs:
   nightly-sign:
     name: Sign the nightly packages
     needs: nightly-package
-    if: github.ref == 'refs/heads/main' && github.repository == 'Flow-Tube/Flow-Desktop'
+    if: github.ref == 'refs/heads/main' && github.repository == 'Masthan008/OpenTube-Desktop'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     environment: nightly-signing
@@ -521,7 +521,7 @@ jobs:
     name: Publish the nightly release
     needs: [nightly-package, nightly-sign]
     # A fork with Actions on would otherwise publish its own nightly release.
-    if: github.ref == 'refs/heads/main' && github.repository == 'Flow-Tube/Flow-Desktop'
+    if: github.ref == 'refs/heads/main' && github.repository == 'Masthan008/OpenTube-Desktop'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     permissions:
