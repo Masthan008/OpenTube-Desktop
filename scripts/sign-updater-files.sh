@@ -12,7 +12,7 @@ plan="$2"
 tauri=".github/signing/node_modules/.bin/tauri"
 
 if [[ -z "${TAURI_SIGNING_PRIVATE_KEY:-}${TAURI_SIGNING_PRIVATE_KEY_PATH:-}" ]]; then
-  echo "::error::No updater signing key in this job's environment." >&2
+  echo "::error::No updater signing key in this job's environment. Set TAURI_SIGNING_PRIVATE_KEY and TAURI_SIGNING_PRIVATE_KEY_PASSWORD in GitHub Secrets." >&2
   exit 1
 fi
 

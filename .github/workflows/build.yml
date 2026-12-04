@@ -397,6 +397,8 @@ jobs:
     environment: nightly-signing
     permissions:
       contents: read
+    outputs:
+      signed: ${{ steps.sign.outputs.signed }}
 
     steps:
       - name: Check out the signing files
@@ -429,17 +431,29 @@ jobs:
         run: node scripts/nightly-updater-manifest.mjs plan upload > signing-plan.tsv
 
       - name: Sign the updater packages
+        id: sign
         env:
-          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.NIGHTLY_SIGNING_PRIVATE_KEY }}
-          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.NIGHTLY_SIGNING_PRIVATE_KEY_PASSWORD }}
-        run: bash scripts/sign-updater-files.sh upload signing-plan.tsv
+          NIGHTLY_SIGNING_PRIVATE_KEY: ${{ secrets.NIGHTLY_SIGNING_PRIVATE_KEY }}
+          NIGHTLY_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.NIGHTLY_SIGNING_PRIVATE_KEY_PASSWORD }}
+        run: |
+          if [[ -z "${NIGHTLY_SIGNING_PRIVATE_KEY:-}" ]]; then
+            echo "::notice::NIGHTLY_SIGNING_PRIVATE_KEY is not set; skipping nightly signing and publishing."
+            echo "signed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          TAURI_SIGNING_PRIVATE_KEY="$NIGHTLY_SIGNING_PRIVATE_KEY" \
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD="${NIGHTLY_SIGNING_PRIVATE_KEY_PASSWORD:-}" \
+            bash scripts/sign-updater-files.sh upload signing-plan.tsv
+          echo "signed=true" >> "$GITHUB_OUTPUT"
 
       - name: Check the signatures against the nightly key
+        if: steps.sign.outputs.signed == 'true'
         run: |
           node scripts/nightly-updater-manifest.mjs write upload
           node scripts/verify-updater-manifests.mjs upload src-tauri/updater-nightly.pub
 
       - name: Upload the signatures
+        if: steps.sign.outputs.signed == 'true'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: nightly-signatures-${{ github.run_number }}
@@ -521,7 +535,7 @@ jobs:
     name: Publish the nightly release
     needs: [nightly-package, nightly-sign]
     # A fork with Actions on would otherwise publish its own nightly release.
-    if: github.ref == 'refs/heads/main' && github.repository == 'Masthan008/OpenTube-Desktop'
+    if: github.ref == 'refs/heads/main' && github.repository == 'Masthan008/OpenTube-Desktop' && needs.nightly-sign.outputs.signed == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     permissions:
