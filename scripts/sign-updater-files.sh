@@ -11,6 +11,11 @@ folder="$1"
 plan="$2"
 tauri=".github/signing/node_modules/.bin/tauri"
 
+if [[ -n "${TAURI_SIGNING_PRIVATE_KEY:-}" ]]; then
+  TAURI_SIGNING_PRIVATE_KEY="$(printf '%s' "$TAURI_SIGNING_PRIVATE_KEY" | tr -d '\r' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//')"
+  export TAURI_SIGNING_PRIVATE_KEY
+fi
+
 if [[ -z "${TAURI_SIGNING_PRIVATE_KEY:-}${TAURI_SIGNING_PRIVATE_KEY_PATH:-}" ]]; then
   echo "::error::No updater signing key in this job's environment. Set TAURI_SIGNING_PRIVATE_KEY and TAURI_SIGNING_PRIVATE_KEY_PASSWORD in GitHub Secrets." >&2
   exit 1

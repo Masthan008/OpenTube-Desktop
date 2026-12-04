@@ -1,7 +1,7 @@
 {
   "name": "opentube",
   "private": true,
-  "version": "0.1.0-beta5",
+  "version": "0.1.0-beta6",
   "description": "Privacy-first YouTube and YouTube Music desktop companion to OpenTube for Android, powered by the native local FlowNeuro recommendation engine.",
   "author": "Masthan",
   "license": "GPL-3.0-only",

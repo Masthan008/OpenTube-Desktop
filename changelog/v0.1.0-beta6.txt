@@ -1,0 +1,12 @@
+OPENTUBE DESKTOP CHANGE LOG
+VERSION: 0.1.0-beta6
+DATE: 2026-12-05
+STATUS: PRE-RELEASE
+
+ABOUT
+OpenTube Desktop is a privacy-first YouTube and YouTube Music client - no account, no ads, no analytics, no telemetry. It is the desktop companion to OpenTube for Android.
+
+FIXES
+- Replaced the upstream nightly updater public key with OpenTube Desktop's own signing keypair (`src-tauri/updater-nightly.pub`).
+- Updated the `Build and test` CI workflow to skip nightly signing/publishing cleanly when nightly signing secrets are absent instead of failing main-branch checks.
+- Improved missing updater key diagnostics and whitespace trimming in `scripts/sign-updater-files.sh`.
