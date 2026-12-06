@@ -21,10 +21,24 @@ if [[ -z "${TAURI_SIGNING_PRIVATE_KEY:-}${TAURI_SIGNING_PRIVATE_KEY_PATH:-}" ]];
   exit 1
 fi
 
+if [[ -n "${TAURI_SIGNING_PRIVATE_KEY_PASSWORD:-}" ]]; then
+  TAURI_SIGNING_PRIVATE_KEY_PASSWORD="$(printf '%s' "$TAURI_SIGNING_PRIVATE_KEY_PASSWORD" | tr -d '\r')"
+  export TAURI_SIGNING_PRIVATE_KEY_PASSWORD
+fi
+
+pw_set="no"
+if [[ -n "${TAURI_SIGNING_PRIVATE_KEY_PASSWORD:-}" ]]; then
+  pw_set="yes"
+fi
+
 count=0
 while IFS=$'\t' read -r version file; do
   # The CLI also prints the signature; the .sig file is what's kept.
-  "$tauri" signer sign --app-version "$version" "$folder/$file" >/dev/null
+  if ! err_out="$("$tauri" signer sign --app-version "$version" "$folder/$file" 2>&1 >/dev/null)"; then
+    err_summary="$(printf '%s' "$err_out" | tr '\r\n' ' ' | sed 's/  */ /g;s/^ //;s/ $//')"
+    echo "::error::Failed to sign $file ($version) [password_set=$pw_set]: $err_summary" >&2
+    exit 1
+  fi
   echo "signed $file for $version"
   count=$((count + 1))
 done <"$plan"

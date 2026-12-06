@@ -1,0 +1,11 @@
+OPENTUBE DESKTOP CHANGE LOG
+VERSION: 0.1.0-beta7
+DATE: 2026-12-06
+STATUS: PRE-RELEASE
+
+ABOUT
+OpenTube Desktop is a privacy-first YouTube and YouTube Music client - no account, no ads, no analytics, no telemetry. It is the desktop companion to OpenTube for Android.
+
+FIXES
+- Enhanced updater signing diagnostics in `scripts/sign-updater-files.sh` to surface exact signing CLI errors and password presence in GitHub Actions annotations.
+- Preserved OpenTube Desktop's permanent release and nightly updater public keys (`src-tauri/tauri.conf.json` and `src-tauri/updater-nightly.pub`).
