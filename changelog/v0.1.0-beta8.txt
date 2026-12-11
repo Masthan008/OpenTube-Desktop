@@ -1,0 +1,12 @@
+OPENTUBE DESKTOP CHANGE LOG
+VERSION: 0.1.0-beta8
+DATE: 2026-12-11
+STATUS: PRE-RELEASE
+
+ABOUT
+OpenTube Desktop is a privacy-first YouTube and YouTube Music client - no account, no ads, no analytics, no telemetry. It is the desktop companion to OpenTube for Android.
+
+IMPROVEMENTS
+- Updated Desktop README branding, asset links, OpenTube logo, and official portal URL (`https://open-tube-website.vercel.app/`), and removed legacy donation/support sections.
+- Updated nightly release titles and notes (`OpenTube Nightly`) while keeping signed updater manifests and package naming compatible.
+- Triggered signed tagged release workflow (`v0.1.0-beta8`) to publish signed Windows, macOS, and Linux binaries with `latest.json`.
